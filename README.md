@@ -42,7 +42,7 @@
       <h4 align="left">01 / SkillBridge</h4>
       <p align="left">Platform <i>peer-to-peer skill exchange</i> untuk mahasiswa dengan sistem kolaborasi dan pertukaran keahlian.</p>
       <p align="left"><code>Laravel</code> <code>Inertia.js</code> <code>React</code> <code>PostgreSQL</code></p>
-      <p align="left"><a href="https://github.com/USERNAME_KAMU/skillbridge"><b>View Repository →</b></a></p>
+      <p align="left"><a href="https://github.com/hadziq15/skillbridge"><b>View Repository →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h4 align="left">02 / Codekeun</h4>
@@ -58,15 +58,15 @@
 ### `03` — ACTIVITY & STATS
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&hide_border=true&bg_color=00000000&title_color=888888&icon_color=888888&text_color=6E7681" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_KAMU&layout=compact&hide_border=true&bg_color=00000000&title_color=888888&text_color=6E7681" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hadziq15&show_icons=true&hide_border=true&bg_color=00000000&title_color=888888&icon_color=888888&text_color=6E7681" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hadziq15&layout=compact&hide_border=true&bg_color=00000000&title_color=888888&text_color=6E7681" />
 </div>
 
 <br/>
 
 <!-- Animasi Grafik Kontribusi (Snake / Streak) -->
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME_KAMU&hide_border=true&background=00000000&stroke=444444&ring=888888&fire=888888&currStreakNum=888888&sideNums=888888&currStreakLabel=6E7681&sideLabels=6E7681&dates=6E7681" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hadziq15&hide_border=true&background=00000000&stroke=444444&ring=888888&fire=888888&currStreakNum=888888&sideNums=888888&currStreakLabel=6E7681&sideLabels=6E7681&dates=6E7681" alt="GitHub Streak" />
 </div>
 
 ---
@@ -77,10 +77,10 @@
   <a href="https://codekeun.biz.id">
     <img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/USERNAME_LINKEDIN">
+  <a href="https://linkedin.com/in/hadziq1508">
     <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:emailkamu@domain.com">
+  <a href="mailto:hadziqfurqon1508@gmail.com">
     <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </div>
